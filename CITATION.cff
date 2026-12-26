@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+type: software
+title: "Abaqus UMAT and USDFLD subroutines for creep in hydrate-bearing sediments"
+authors:
+  - family-names: "Li"
+    given-names: "Chenglong"
+repository-code: "https://github.com/13280853281-art/hydrate-creep-subroutines"
+keywords:
+  - "gas hydrates"
+  - "creep"
+  - "viscoplasticity"
+  - "compaction"
+  - "Abaqus"
+  - "UMAT"
+  - "USDFLD"
